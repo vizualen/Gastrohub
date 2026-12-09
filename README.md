@@ -36,5 +36,31 @@ npm run dev
 npm run lint
 npm run build
 ```
+## Struktura projekta
 
+- components – ponovno uporabne komponente
+- pages – posamezne strani aplikacije
+- layouts – skupna postavitev strani
+- data – testni podatki restavracij
+- assets – slike in ikone
+
+## Uporabljene tehnologije
+
+- React
+- JavaScript
+- Vite
+- React Router
+- CSS
+- Git in GitHub
+
+## Komponente
+
+- Navbar
+- Footer
+- RestaurantCard
+- Button
+- InputField
+- SectionTitle
+- SearchBar
+- Layout
 Podatki so testni in se trenutno ne shranjujejo v podatkovno bazo.
